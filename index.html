@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Garden Table — Seasonal plates, served simply</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Grain overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">The Garden Table</div>
+    <div class="nav-links">
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#reserve" class="nav-link">Reserve</a>
+      <a href="#private" class="nav-link">Private Dining</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <button class="mobile-menu-btn" aria-label="Open menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu">
+    <button class="mobile-menu-close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <a href="#menu" class="mobile-nav-link">Menu</a>
+    <a href="#reserve" class="mobile-nav-link">Reserve</a>
+    <a href="#private" class="mobile-nav-link">Private Dining</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="#reserve" class="btn-primary mobile-cta">Book a table</a>
+  </div>
+
+  <!-- Section 1: Hero -->
+  <section id="hero" class="section section-pinned">
+    <div class="hero-bg">
+      <img src="images/hero_bg.jpg" alt="Kitchen with fresh ingredients">
+      <div class="hero-bg-overlay"></div>
+    </div>
+
+    <div class="corner-bracket corner-bracket-tl"></div>
+    <div class="corner-bracket corner-bracket-br"></div>
+
+    <div class="hero-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/hero_dish.jpg" alt="Seasonal vegetable dish">
+      </div>
+    </div>
+
+    <div class="hero-headline">
+      <p class="text-label">LUNCH • DINNER • WEEKEND BRUNCH</p>
+      <h1>
+        <span>Seasonal</span>
+        <span>plates,</span>
+        <span>served</span>
+        <span>simply.</span>
+      </h1>
+    </div>
+
+    <div class="hero-right">
+      <p class="body-text">We cook what's growing now—local produce, small batches, and a menu that changes with the harvest.</p>
+      <a href="#menu" class="link-underline">View today's menu</a>
+    </div>
+  </section>
+
+  <!-- Section 2: Menu Preview -->
+  <section id="menu" class="section section-pinned">
+    <div class="menu-bg">
+      <img src="images/menu_bg.jpg" alt="Kitchen preparation">
+      <div class="menu-bg-overlay"></div>
+    </div>
+
+    <div class="menu-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/menu_dish.jpg" alt="Hand-rolled pasta">
+      </div>
+    </div>
+
+    <div class="menu-dish menu-dish-1">
+      <p class="text-label text-white">TODAY'S MENU</p>
+      <h3>Heirloom Tomato Salad</h3>
+      <p class="dish-desc">Cucumber, basil vinaigrette, toasted seeds</p>
+    </div>
+
+    <div class="menu-dish menu-dish-2">
+      <h3>Hand-Rolled Pasta</h3>
+      <p class="dish-desc">Slow-cooked tomato, parmesan, fresh herbs</p>
+    </div>
+
+    <div class="menu-dish menu-dish-3">
+      <h3>Roasted Market Fish</h3>
+      <p class="dish-desc">Charred lemon, fennel, olive oil</p>
+      <a href="#menu" class="link-underline text-white">See full menu</a>
+    </div>
+  </section>
+
+  <!-- Section 3: Ingredients -->
+  <section id="ingredients" class="section section-pinned">
+    <div class="ingredients-bg">
+      <img src="images/ingredients_bg.jpg" alt="Farm field with produce">
+      <div class="ingredients-bg-overlay"></div>
+    </div>
+
+    <div class="corner-bracket corner-bracket-tl"></div>
+    <div class="corner-bracket corner-bracket-br"></div>
+
+    <div class="ingredients-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/ingredients_dish.jpg" alt="Fresh greens">
+      </div>
+    </div>
+
+    <div class="ingredients-headline">
+      <p class="text-label text-white">SOURCED WITH CARE</p>
+      <h2>Farm to table.</h2>
+    </div>
+
+    <div class="ingredients-body">
+      <p class="body-text text-white">We work with local growers and fishmongers. That means fresher flavor, smaller miles, and a menu that follows the season.</p>
+      <a href="#" class="link-underline text-white">Meet our suppliers</a>
+    </div>
+  </section>
+
+  <!-- Section 4: Reservation -->
+  <section id="reserve" class="section section-pinned">
+    <div class="reserve-bg">
+      <img src="images/reserve_bg.jpg" alt="Restaurant interior">
+      <div class="reserve-bg-overlay"></div>
+    </div>
+
+    <div class="reserve-porthole porthole porthole-ring">
+      <div class="reserve-card">
+        <p class="text-label text-center">DINNER • WED–SUN</p>
+        <h3 class="text-center">Reserve your seat</h3>
+        
+        <form class="reserve-form">
+          <div class="form-group">
+            <label class="text-label">DATE</label>
+            <input type="date" class="form-input">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="text-label">TIME</label>
+              <select class="form-input">
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="text-label">GUESTS</label>
+              <select class="form-input">
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5+</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary w-full">Request a table</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="reserve-headline">
+      <h2>Reserve your seat.</h2>
+    </div>
+
+    <div class="reserve-body">
+      <p class="body-text text-white">Join us for dinner Wednesday through Sunday. We keep tables for walk-ins too.</p>
+      <p class="body-text text-white-70">Prefer a call? <span class="text-white">(555) 014‑2731</span></p>
+    </div>
+  </section>
+
+  <!-- Section 5: Private Dining -->
+  <section id="private" class="section section-pinned">
+    <div class="private-bg">
+      <img src="images/private_bg.jpg" alt="Private dining setup">
+      <div class="private-bg-overlay"></div>
+    </div>
+
+    <div class="corner-bracket corner-bracket-tl"></div>
+    <div class="corner-bracket corner-bracket-br"></div>
+
+    <div class="private-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/private_dish.jpg" alt="Plated fish dish">
+      </div>
+    </div>
+
+    <div class="private-headline">
+      <p class="text-label text-white">FOR 8 TO 40 GUESTS</p>
+      <h2>Private dining.</h2>
+    </div>
+
+    <div class="private-body">
+      <p class="body-text text-white">Host a dinner that feels effortless—family-style menus, wine pairings, and a space that's all yours.</p>
+      <a href="#" class="link-underline text-white">Plan an event</a>
+    </div>
+  </section>
+
+  <!-- Section 6: Gift Cards -->
+  <section id="gift" class="section section-pinned">
+    <div class="gift-bg">
+      <img src="images/gift_bg.jpg" alt="Cozy dining scene">
+      <div class="gift-bg-overlay"></div>
+    </div>
+
+    <div class="gift-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/gift_dish.jpg" alt="Dessert plate">
+      </div>
+    </div>
+
+    <div class="gift-headline">
+      <p class="text-label text-white">GIVE THE GARDEN TABLE</p>
+      <h2>Gift cards.</h2>
+    </div>
+
+    <div class="gift-body">
+      <p class="body-text text-white">A birthday, a thank you, a Tuesday surprise—send a dinner they'll remember.</p>
+      <a href="#" class="link-underline text-white">Buy a gift card</a>
+    </div>
+  </section>
+
+  <!-- Section 7: Newsletter -->
+  <section id="newsletter" class="section section-flowing">
+    <div class="botanical-watermark">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+        <path d="M20,80 Q30,50 20,20 M50,90 Q60,50 50,10 M80,80 Q70,50 80,20" stroke="#162C24" stroke-width="0.5" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="newsletter-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/salad_dish.jpg" alt="Fresh salad">
+      </div>
+    </div>
+
+    <div class="newsletter-content">
+      <h2>Stay in the loop.</h2>
+      <p class="body-text">Get the weekly menu, seasonal updates, and first access to reservations.</p>
+      
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email" class="form-input">
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+      <p class="text-label text-muted">No spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- Section 8: Footer -->
+  <section id="contact" class="section section-flowing footer-section">
+    <div class="footer-porthole porthole porthole-ring">
+      <div class="porthole-inner">
+        <img src="images/footer_photo.jpg" alt="Table setting">
+      </div>
+    </div>
+
+    <div class="footer-content">
+      <h2>Visit us.</h2>
+      
+      <div class="contact-info">
+        <p>12 Market Lane, Portland, OR 97205</p>
+        <p class="text-muted">Wed–Sun: 11am–3pm, 5pm–10pm</p>
+        <p>(555) 014‑2731</p>
+        <p class="text-muted">hello@thegardentable.co</p>
+      </div>
+
+      <a href="#" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        Get directions
+      </a>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="#" class="footer-link">Privacy</a>
+        <a href="#" class="footer-link">Terms</a>
+        <a href="#" class="footer-link">Accessibility</a>
+      </div>
+      
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+      </div>
+      
+      <p class="copyright">© 2026 The Garden Table. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
